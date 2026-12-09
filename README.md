@@ -15,7 +15,9 @@ Loja online de Teclados entre outros produtos.
 
 Baseado nas suas Fontes , Quanto preciso para começar a tocar em um teclado bom , sem gastar muito pra isso ?
 Resposta:
+
 Para começar a tocar em um **teclado bom sem gastar muito**
+
 o investimento total inicial (somando o instrumento e os acessórios ergonômicos básicos) parte de **R\$ 1.100 a R\$ 1.300**. 
 
 O valor exato varia conforme o seu objetivo musical (estudar teclado popular com acompanhamentos ou aprender piano tradicional com teclas pesadas).
